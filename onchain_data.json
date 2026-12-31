@@ -1,6 +1,6 @@
 {
-    "timestamp": "2026-12-31T02:58:42.796650Z",
-    "eth_price_usd": 1648.76,
+    "timestamp": "2026-12-31T10:32:51.986223Z",
+    "eth_price_usd": 1631.06,
     "global_alert": false,
     "wallets": {
         "Binance Hot Wallet": {
@@ -15,7 +15,7 @@
         "Coinbase Hot Wallet": {
             "address": "0x71660c4005ba85c37ccec55d0c4493e66fe775d3",
             "eth_balance": 11.083348634293612,
-            "total_usd": 18273.781894277938,
+            "total_usd": 18077.606623450938,
             "delta_eth": 0.0,
             "delta_usd": 0.0,
             "alert": false,
